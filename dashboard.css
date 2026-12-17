@@ -13,3 +13,16 @@ a{color:var(--gold)}main{max-width:920px;margin:0 auto;padding:20px 16px 40px}
 .rank{color:var(--red);font-weight:700;margin-right:8px}.src{color:var(--muted);font-size:.85rem}
 .track{display:flex;justify-content:space-between;gap:12px;border-top:1px solid var(--line);padding:10px 0}.track:first-of-type{border-top:none}
 footer{text-align:center;color:var(--muted);padding:20px;font-size:.9rem}
+.badge.focus{background:var(--gold);color:#1b1408;font-weight:700}
+.tagrow{margin:6px 0}.tagrow .badge{margin-right:6px}
+.filters{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.filters input,.filters select{background:var(--panel2);color:var(--text);border:1px solid var(--line);border-radius:10px;padding:9px 12px;font:inherit}
+.filters #q{flex:1;min-width:220px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.chip{padding:7px 16px;border-radius:999px;border:1px solid var(--line);background:var(--panel2);color:var(--text);font:inherit;cursor:pointer}
+.chip.active{background:var(--gold);color:#1b1408;border-color:var(--gold);font-weight:700}
+.bar-row{display:flex;align-items:center;gap:10px;margin:8px 0}
+.bar-label{width:7em;text-align:right;color:var(--muted)}
+.bar-track{flex:1;background:var(--panel2);border-radius:999px;height:16px;overflow:hidden}
+.bar-fill{display:block;height:100%;background:var(--gold);border-radius:999px}
+h3{color:var(--gold);margin:16px 0 4px}
