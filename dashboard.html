@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>POPOGO Dashboard</title>
+<meta name="description" content="爻卦分析與每日重大財經新聞追蹤入口">
+<link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+<header class="top"><h1>POPOGO</h1><p class="sub">Dashboard</p><p class="muted" id="updated">資料載入中…</p></header>
+<main>
+<div class="grid">
+<section class="card"><h2>爻卦分析</h2><p>原本功能完整保留：搖銅錢／手動排卦，本卦、互卦、變卦、錯卦、綜卦與動爻判讀。</p><a class="btn" href="index.html">開啟爻卦分析</a></section>
+<section class="card"><h2>新聞追蹤</h2><p>每日早上 8:00 重大財經新聞前三則，只看經濟日報與中央社，只報事實並附原文連結。</p><a class="btn" href="news.html">開啟新聞追蹤</a></section>
+</div>
+<section class="card"><h2>排程追蹤</h2><div id="tracking"><p class="muted">載入中…</p></div></section>
+<div id="latest-news"></div>
+</main>
+<footer>POPOGO Dashboard</footer>
+<script src="news.js"></script>
+<script>renderDashboard()</script>
+</body>
+</html>

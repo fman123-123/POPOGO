@@ -1,0 +1,15 @@
+:root{--bg:#14110f;--panel:#1f1a17;--panel2:#29221e;--line:#3a3029;--text:#ece4d8;--muted:#a89d8e;--gold:#d4a94f;--red:#e0533d}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:"Noto Serif TC","Songti TC","Microsoft JhengHei",serif;line-height:1.7}
+a{color:var(--gold)}main{max-width:920px;margin:0 auto;padding:20px 16px 40px}
+.top{text-align:center;padding:28px 16px 4px}.top h1{margin:0;color:var(--gold);letter-spacing:.25em;font-size:2rem}.sub{color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:16px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px;margin-top:14px}.grid .card{margin-top:0}
+.card h2{margin:0 0 8px;color:var(--gold);font-size:1.15rem;letter-spacing:.08em}.muted{color:var(--muted);font-size:.92rem}
+.btn{display:inline-block;margin-top:10px;padding:9px 18px;border-radius:10px;background:var(--gold);color:#1b1408;font-weight:700;text-decoration:none}
+.btn.ghost{background:transparent;color:var(--gold);border:1px solid var(--gold)}
+.badge{display:inline-block;padding:1px 10px;border:1px solid var(--gold);border-radius:999px;color:var(--gold);font-size:.8rem}
+.badge.wait{border-color:var(--red);color:var(--red)}
+.news-item{border-top:1px solid var(--line);padding:12px 0}.news-item:first-of-type{border-top:none}
+.rank{color:var(--red);font-weight:700;margin-right:8px}.src{color:var(--muted);font-size:.85rem}
+.track{display:flex;justify-content:space-between;gap:12px;border-top:1px solid var(--line);padding:10px 0}.track:first-of-type{border-top:none}
+footer{text-align:center;color:var(--muted);padding:20px;font-size:.9rem}
