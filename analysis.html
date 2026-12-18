@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>新聞分析 · POPOGO</title>
+<meta name="description" content="財經新聞結構化分析：大盤數據、主題熱度、事件串聯、明細表">
+<link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+<header class="top"><h1>新聞分析</h1><p class="sub">半導體、電力、AI、大盤 · 只統計已累積事實，不作推測</p><p class="muted" id="updated">資料載入中…</p></header>
+<main>
+<p><a href="dashboard.html">← 回 Dashboard</a>　<a href="news.html">新聞追蹤</a>　<a href="index.html">爻卦分析</a></p>
+<div id="kpi"></div>
+<div id="heatmap"></div>
+<div id="metrics"></div>
+<div id="threads"></div>
+<section class="card"><h2>明細表</h2><p class="muted">可依標籤篩選；匯出 CSV 後可用試算表再分析。</p>
+<div class="chips" id="tag-chips"></div>
+<p><button type="button" class="chip" id="csv">匯出 CSV</button></p>
+<div class="table-wrap" id="detail"></div></section>
+</main>
+<footer>數字擷取自經濟日報、中央社原文；「可能影響相關」為分類整理。</footer>
+<script src="analysis.js"></script>
+<script>renderAnalysis()</script>
+</body>
+</html>
