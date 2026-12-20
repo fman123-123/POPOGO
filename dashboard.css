@@ -36,3 +36,9 @@ td.heat{text-align:center;min-width:52px}
 .heat-1{background:#4a3a1a}.heat-2{background:#7c5a14}.heat-3{background:var(--gold);color:#1b1408;font-weight:700}
 
 .badge.sector{border-color:#7fb3d5;color:#7fb3d5}
+
+.chart{width:100%;height:auto;display:block}
+.chart text{fill:var(--muted);font-size:11px}
+.chart .gridline{stroke:var(--line);stroke-width:1}
+.legend{display:flex;flex-wrap:wrap;gap:12px;margin:6px 0}
+.legend span::before{content:'';display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;background:var(--c)}
