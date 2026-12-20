@@ -34,3 +34,5 @@ th{color:var(--gold);white-space:nowrap}
 td.num{white-space:nowrap;color:var(--gold)}
 td.heat{text-align:center;min-width:52px}
 .heat-1{background:#4a3a1a}.heat-2{background:#7c5a14}.heat-3{background:var(--gold);color:#1b1408;font-weight:700}
+
+.badge.sector{border-color:#7fb3d5;color:#7fb3d5}
