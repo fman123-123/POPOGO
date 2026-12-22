@@ -3,14 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>新聞追蹤 · POPOGO</title>
-<meta name="description" content="每日重大財經新聞前三則，只看經濟日報與中央社，標籤搜尋與趨勢圖表">
+<title>新聞追蹤與分析 · POPOGO</title>
+<meta name="description" content="每日重大財經新聞前三則，只看經濟日報與中央社，標籤搜尋、趨勢圖表與結構化分析">
 <link rel="stylesheet" href="dashboard.css">
 </head>
 <body>
-<header class="top"><h1>新聞追蹤</h1><p class="sub">每日重大財經新聞前三則 · 主要關注：半導體、電力、AI、大盤</p><p class="muted" id="updated">資料載入中…</p></header>
+<header class="top"><h1>新聞追蹤與分析</h1><p class="sub">每日重大財經新聞前三則 · 主要關注：半導體、電力、AI、大盤</p><p class="muted" id="updated">資料載入中…</p></header>
 <main>
-<p><a href="dashboard.html">← 回 Dashboard</a>　<a href="analysis.html">新聞分析</a>　<a href="index.html">爻卦分析</a></p>
+<p><a href="dashboard.html">← 回 Dashboard</a>　<a href="index.html">爻卦分析</a></p>
+<div id="kpi"></div>
 <section class="card">
 <h2>搜尋累積新聞</h2>
 <div class="filters">
@@ -27,10 +28,18 @@
 <button type="button" class="chip active" data-range="30">近 30 天</button>
 <button type="button" class="chip" data-range="0">全部</button>
 </div>
-<div id="charts"></div>
+<div id="charts-news"></div>
+<div id="charts-analysis"></div>
+<div id="heatmap"></div>
+<div id="metrics"></div>
+<div id="threads"></div>
+<section class="card"><h2>明細表</h2><p class="muted">可依標籤篩選；匯出 CSV 後可用試算表再分析。</p>
+<div class="chips" id="detail-tag-chips"></div>
+<p><button type="button" class="chip" id="csv">匯出 CSV</button></p>
+<div class="table-wrap" id="detail"></div></section>
 <div id="all-news"></div>
 </main>
-<footer>只報事實，不加推測；標籤與「可能影響相關」為分類整理，每則附經濟日報或中央社原文連結。</footer>
+<footer>只報事實，不加推測；標籤與「可能影響相關」為分類整理，每則附經濟日報或中央社原文連結。數字擷取自原文。</footer>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/sql.js/1.10.3/sql-wasm.js"></script>
 <script src="news-data.js"></script>
 <script src="news.js"></script>
