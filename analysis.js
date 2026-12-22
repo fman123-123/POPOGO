@@ -2,7 +2,7 @@ const FOCUS=['半導體','電力','AI','大盤'];const SECTORS=['數位雲端','
 let DATA=null,activeTag='全部';
 function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
 function items(){return (DATA.days||[]).flatMap(d=>(d.items||[]).map(it=>({...it,date:d.date})))}
-async function renderAnalysis(){try{const r=await fetch('news.json',{cache:'no-store'});DATA=await r.json()}catch(e){document.getElementById('kpi').innerHTML='<section class="card"><p class="muted">讀不到 news.json。</p></section>';return}
+async function renderAnalysis(){try{DATA=await loadNewsData()}catch(e){document.getElementById('kpi').innerHTML='<section class="card"><p class="muted">讀不到 資料庫 news.sql。</p></section>';return}
 document.getElementById('updated').textContent='資料更新：'+DATA.updated_at.replace('T',' ').slice(0,16)+'（台灣時間）｜累積 '+(DATA.days||[]).length+' 天、'+items().length+' 則';
 renderKpi();renderCharts();renderHeatmap();renderMetrics();renderThreads();renderChips();renderDetail();
 document.getElementById('csv').onclick=exportCsv}
